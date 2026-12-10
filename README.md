@@ -3,7 +3,7 @@
 I'm the one sitting in interviews, so I built the tool I wanted on the candidate's side: upload your resume → get an ATS score with a check-by-check breakdown → match the resume against a job description, point by point, with actual quotes from your resume as proof → practise mock interviews → turn every gap into a task and keep track of your applications.
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-hiresense--ai--s8ih.onrender.com-black)](https://hiresense-ai-s8ih.onrender.com)
-![Tests](https://img.shields.io/badge/tests-197%20passing-black)
+![Tests](https://img.shields.io/badge/tests-183%20passing-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
 ![Top language](https://img.shields.io/github/languages/top/pawanriko/hiresense-ai)
 ![Stars](https://img.shields.io/github/stars/pawanriko/hiresense-ai?style=social)
@@ -102,7 +102,7 @@ python manage.py runserver
 
 The HTML pages sign in as `demo` / `demo1234` (see `/accounts/login/`). The React app signs in with the same Django accounts (email + password, e.g. `demo@hiresense.ai` / `demo1234`) once the frontend is built: `cd frontend && npm install && npm run build`. Google/GitHub buttons appear when the OAuth env vars are set (see "Google/GitHub sign-in" below).
 
-> **Python 3.13+ note:** `psycopg[binary]` (the Postgres driver) may not have a wheel for the newest Python yet. SQLite mode never uses it — if `pip install` fails on psycopg, install everything else and skip it: `pip install Django==5.2.19 pypdf==6.21.2 python-docx==1.2.0 requests==2.34.2 python-dotenv==1.2.4 "PyJWT[crypto]==2.15.1" cryptography==50.0.2 gunicorn==23.0.0 whitenoise==6.9.0`
+> **Python 3.13+ note:** `psycopg[binary]` (the Postgres driver) may not have a wheel for the newest Python yet. SQLite mode never uses it — if `pip install` fails on psycopg, install everything else and skip it: `pip install Django==5.2.20 pypdf==6.21.2 python-docx==1.2.0 requests==2.34.2 python-dotenv==1.2.4 django-allauth==65.23.1 "PyJWT[crypto]==2.15.1" cryptography==50.0.2 gunicorn==23.0.0 whitenoise==6.9.0`
 
 **Working on the frontend** (with hot reload): run Django on :8000 as above, then `cd frontend && npm install && npm run dev` and open http://localhost:5173. Vite proxies `/api` to Django, so logging in works exactly like production.
 
