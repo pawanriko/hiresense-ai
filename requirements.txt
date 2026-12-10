@@ -9,7 +9,7 @@ requests==2.34.2
 python-dotenv==1.2.4
 # Google/GitHub sign-in (django-allauth). PyJWT + cryptography verify
 # Google ID tokens; requests (above) talks to the OAuth providers.
-django-allauth==65.20.1
+django-allauth==65.23.1
 PyJWT[crypto]==2.15.1
 cryptography==50.0.2
 # Postgres driver (psycopg 3) + prebuilt binary, added for the Supabase
