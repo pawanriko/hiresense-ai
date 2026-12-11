@@ -1,16 +1,36 @@
-# HireSense AI
+<h1 align="center">🎯 HireSense AI</h1>
+
+<p align="center"><b>Candidate-side interview prep</b> — ATS resume scoring, JD matching with proof, mock interviews & application tracking.</p>
+
+<p align="center">
+  <a href="https://hiresense-ai-s8ih.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-E4405F?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Tests-183%20passing-2ea44f?style=for-the-badge" alt="183 tests passing">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
+</p>
+
+<img src="screenshots/live.jpg" alt="HireSense AI live dashboard — resumes, JD match, application tracker" width="100%" />
 
 I'm the one sitting in interviews, so I built the tool I wanted on the candidate's side: upload your resume → get an ATS score with a check-by-check breakdown → match the resume against a job description, point by point, with actual quotes from your resume as proof → practise mock interviews → turn every gap into a task and keep track of your applications.
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-hiresense--ai--s8ih.onrender.com-black)](https://hiresense-ai-s8ih.onrender.com)
-![Tests](https://img.shields.io/badge/tests-183%20passing-black)
-![License](https://img.shields.io/badge/license-MIT-black)
-![Top language](https://img.shields.io/github/languages/top/pawanriko/hiresense-ai)
-![Stars](https://img.shields.io/github/stars/pawanriko/hiresense-ai?style=social)
-
 ## Try it live
 
-**[hiresense-ai-s8ih.onrender.com](https://hiresense-ai-s8ih.onrender.com)** — there's a public demo account: **`demo` / `demo1234`**.
+<table>
+  <tr>
+    <td valign="top">
+
+**🌐 [hiresense-ai-s8ih.onrender.com](https://hiresense-ai-s8ih.onrender.com)** — there's a public demo account: **`demo` / `demo1234`**.
+
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/qr-live.png" alt="QR code to open the HireSense AI live demo" width="150" /><br/>
+      <sub><b>Scan to open<br/>on your phone</b></sub>
+    </td>
+  </tr>
+</table>
 
 Two honest warnings: it's on Render's free tier, which sleeps when nobody visits, so the first load after a while can take up to a minute. And uploaded resumes are stored on the service's own disk, which Render wipes on redeploys — fixing that is on the roadmap below.
 
