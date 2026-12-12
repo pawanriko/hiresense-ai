@@ -80,15 +80,12 @@ Two honest warnings: it's on Render's free tier, which sleeps when nobody visits
 
 ## How it flows
 
-```mermaid
-flowchart LR
-    You([Candidate]) --> Upload[Upload resume]
-    Upload --> ATS[ATS scoring<br/>5 fixed rule categories]
-    ATS --> Match[JD Match<br/>criteria + evidence quotes]
-    Match --> Mock[Mock interview<br/>5 questions, fixed rubric]
-    Mock --> Gaps[Gap tasks + application tracker]
-    Gaps --> You
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/images/architecture-dark.svg" />
+    <img src=".github/images/architecture-light.svg" alt="HireSense AI flow: a candidate uploads a resume and job description; fixed-rule ATS scoring and JD matching with evidence quotes feed a rubric-scored mock interview, whose gaps become tasks and applications — scores are never computed by AI" width="880" />
+  </picture>
+</p>
 
 ```mermaid
 flowchart LR
