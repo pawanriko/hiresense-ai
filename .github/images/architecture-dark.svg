@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 322" width="880" height="322" role="img">
+<title>HireSense AI architecture</title>
+<style>
+.bgr{fill:#0d1117}
+.eb{font:500 10px ui-monospace,Menlo,Consolas,monospace;fill:#9198a1;letter-spacing:.14em}
+.pt{font:650 18px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.pb{font:600 12.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.ps{font:400 10.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9198a1}
+.mb{font:400 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.ms{font:400 10.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9198a1}
+.bt{font:600 11.5px ui-monospace,Menlo,Consolas,monospace;fill:#db61a2}
+.flow{stroke:#db61a2;stroke-width:2;fill:none;stroke-dasharray:7 7;animation:flow 1.6s linear infinite}
+.flowR{stroke:#db61a2;stroke-width:2;fill:none;stroke-dasharray:7 7;animation:flowR 1.6s linear infinite;opacity:.55}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes flowR{to{stroke-dashoffset:28}}
+@media (prefers-reduced-motion: reduce){.flow,.flowR{animation:none!important}}
+</style>
+<rect class="bgr" x="0" y="0" width="880" height="322" rx="10"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#db61a2"/></marker></defs>
+<text class="eb" x="30" y="30">WHERE YOU PREPARE</text>
+<text class="eb" x="306" y="30">SCORES BY RULES, NEVER BY AI</text>
+<text class="eb" x="606" y="30">WHAT YOU GET BACK</text>
+<rect x="30" y="48" width="206" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="44" y="68">Candidate (you)</text><text class="ps" x="44" y="84">resume + job description</text>
+<rect x="30" y="108" width="206" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="44" y="128">Resume upload</text><text class="ps" x="44" y="144">PDF / DOCX extraction</text>
+<rect x="30" y="168" width="206" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="44" y="188">Mock interview</text><text class="ps" x="44" y="204">track + difficulty</text>
+<rect x="606" y="48" width="244" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="620" y="68">ATS score report</text><text class="ps" x="620" y="84">every check explained</text>
+<rect x="606" y="108" width="244" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="620" y="128">Interview report</text><text class="ps" x="620" y="144">per-topic scores</text>
+<rect x="606" y="168" width="244" height="46" rx="9" fill="#161b22" stroke="#30363d"/><text class="pb" x="620" y="188">Task checklist</text><text class="ps" x="620" y="204">Applied → Offer pipeline</text>
+<rect x="300" y="48" width="280" height="212" rx="12" fill="#161b22" stroke="#db61a2" stroke-width="1.4"/>
+<text class="pt" x="318" y="82">HireSense AI</text>
+<circle cx="326" cy="106" r="3" fill="#db61a2"/>
+<text class="mb" x="338" y="110">ATS scoring · 5 fixed categories</text>
+<circle cx="326" cy="130" r="3" fill="#db61a2"/>
+<text class="mb" x="338" y="134">JD Match with evidence quotes</text>
+<circle cx="326" cy="154" r="3" fill="#db61a2"/>
+<text class="mb" x="338" y="158">Interview rubric report</text>
+<circle cx="326" cy="178" r="3" fill="#db61a2"/>
+<text class="mb" x="338" y="182">Gap tasks + application tracker</text>
+<text class="ms" x="318" y="246">one core, every client</text>
+<path class="flow" marker-end="url(#ar)" d="M236 71 C 262 71, 268 154, 298 154"/>
+<path class="flowR" marker-end="url(#ar)" d="M236 131 C 262 131, 268 154, 298 154"/>
+<path class="flow" marker-end="url(#ar)" d="M236 191 C 262 191, 268 154, 298 154"/>
+<path class="flow" marker-end="url(#ar)" d="M582 154 C 594 154, 590 71, 604 71"/>
+<path class="flowR" marker-end="url(#ar)" d="M582 154 C 594 154, 590 131, 604 131"/>
+<path class="flow" marker-end="url(#ar)" d="M582 154 C 594 154, 590 191, 604 191"/>
+<rect x="30" y="272" width="820" height="36" rx="9" fill="none" stroke="#db61a2" stroke-dasharray="5 5"/>
+<text class="bt" x="440" y="295" text-anchor="middle">Django API · Neon Postgres · AI drafts only — it never computes a score</text>
+</svg>
