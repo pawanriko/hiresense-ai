@@ -18,6 +18,14 @@
   <a href="https://hiresense-ai-s8ih.onrender.com">Live demo</a> · <a href="#quick-start">Quick start</a> · <a href="#how-it-flows">How it flows</a> · <a href="#tests">Tests</a> · MIT
 </p>
 
+<p align="center">
+  <img src=".github/images/animated-header.svg" alt="HireSense AI animated banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/typing.svg" alt="HireSense AI rotating taglines" width="620" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/live.jpg" />
   <source media="(prefers-color-scheme: light)" srcset="screenshots/live-light.jpg" />
@@ -85,6 +93,14 @@ Two honest warnings: it's on Render's free tier, which sleeps when nobody visits
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/architecture-dark.svg" />
     <img src=".github/images/architecture-light.svg" alt="HireSense AI flow: a candidate uploads a resume and job description; fixed-rule ATS scoring and JD matching with evidence quotes feed a rubric-scored mock interview, whose gaps become tasks and applications — scores are never computed by AI" width="880" />
   </picture>
+<p align="center">
+  <img src=".github/images/workflow.svg" alt="HireSense AI animated workflow diagram" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/demo.svg" alt="HireSense AI animated product demo" width="720" />
+</p>
+
 </p>
 
 ```mermaid
